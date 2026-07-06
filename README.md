@@ -132,3 +132,10 @@ windows本地工具
 - 本技术功能与zip\rar等压缩软件完全一致，只是展现方式不同，以上软件均可替代。
 
 
+## Docker as API Server
+- build the docker image
+`docker build -t ss_tool_api:local .`
+- run the docker container
+`docker run --rm -p 8000:8000 ss_tool_api:local `
+
+
