@@ -1,0 +1,21 @@
+.git
+__pycache__
+*.pyc
+.cursor
+.venv
+*.egg-info
+.pytest_cache
+.mypy_cache
+.ruff_cache
+
+# Standalone binaries (not needed in API container)
+duck_decoder.exe
+duck_encoder.exe
+macOS-duck-decoder
+macOS-duck-encoder
+
+# Large assets / ComfyUI-only
+test.png
+tag.png
+AIGCgroup.jpg
+Workflow Example/

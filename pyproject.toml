@@ -1,0 +1,17 @@
+[project]
+name = "ss-tool-decode-api"
+version = "0.1.0"
+description = "HTTP decode API for Super-SecureMediaProtection duck images"
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi",
+    "uvicorn[standard]",
+    "httpx",
+    "pillow",
+    "numpy==1.26.4",
+    "moviepy==2.2.1",
+    "imageio-ffmpeg",
+]
+
+[tool.uv]
+package = false
